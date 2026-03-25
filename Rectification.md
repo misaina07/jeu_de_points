@@ -1,0 +1,4 @@
+- Points Trop gros 
+- taille X et Y doivent etre nbr de points pas nbre de cases
+- joueur peut marquer si il est en position de marquer avec points trait de ce meme joueur
+- nbMarquer doit etre parametrable sur fenetre

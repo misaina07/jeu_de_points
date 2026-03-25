@@ -1,0 +1,39 @@
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+D:\ITU\PROG\S4\S4.PROG-Jeu_Point\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Misai\OneDrive\Bureau\S4\MR_TAHIANA\JEU POINT\JEU POINT\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
